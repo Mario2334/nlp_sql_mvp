@@ -1,0 +1,21 @@
+# Ignore dependencies and caches
+node_modules
+npm-debug.log
+.yarn-cache
+.pnpm-store
+
+# VCS
+.git
+.gitignore
+
+# OS / editor files
+.DS_Store
+*.swp
+
+# Build outputs (they will be generated inside the image)
+dist
+
+# Environment / local data
+.env
+*.log
+data.sqlite

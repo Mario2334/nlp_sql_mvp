@@ -1,0 +1,60 @@
+# Root .gitignore for NL → SQL monorepo
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+/dist/
+**/dist/
+/build/
+**/build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite/Cache
+.cache/
+.tmp/
+.temp/
+
+# Env files (keep example)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# SQLite database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-journal
+backend/data.sqlite
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+
+# Misc
+*.local
+
+backend/.voltagent
+backend/data.sqlite-shm
+backend/data.sqlite-wal
